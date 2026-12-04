@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/thegunn/github/AirJack/firmware/rx/build/CMakeFiles/bootloader
+/home/thegunn/github/AirJack/firmware/rx/build/CMakeFiles/bootloader.rule
+/home/thegunn/github/AirJack/firmware/rx/build/CMakeFiles/bootloader-complete.rule
+/home/thegunn/github/AirJack/firmware/rx/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/thegunn/github/AirJack/firmware/rx/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/thegunn/github/AirJack/firmware/rx/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/thegunn/github/AirJack/firmware/rx/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/thegunn/github/AirJack/firmware/rx/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/thegunn/github/AirJack/firmware/rx/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/thegunn/github/AirJack/firmware/rx/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

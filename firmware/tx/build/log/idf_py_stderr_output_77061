@@ -1,0 +1,122 @@
+Command: cmake -G Ninja -B /home/thegunn/github/AirJack/firmware/tx/build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/home/thegunn/.espressif/tools/python/v6.1.1/venv/bin/python3 -DESP_PLATFORM=1 -DCCACHE_ENABLE=False /home/thegunn/github/AirJack/firmware/tx
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/bootloader/Kconfig.projbuild:383: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/bootloader/Kconfig.projbuild:423: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/bt/common/Kconfig.in:180: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/bt/host/bluedroid/Kconfig.in:75: Choice symbol BT_ENC_KEY_SIZE_CTRL_STD (member of BT_ENC_KEY_SIZE_CTRL_ENABLED choice) is defined with a warning, which has no effect for choice symbols.
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/bt/host/bluedroid/Kconfig.in:81: Choice symbol BT_ENC_KEY_SIZE_CTRL_VSC (member of BT_ENC_KEY_SIZE_CTRL_ENABLED choice) is defined with a warning, which has no effect for choice symbols.
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/bt/host/bluedroid/Kconfig.in:88: Choice symbol BT_ENC_KEY_SIZE_CTRL_NONE (member of BT_ENC_KEY_SIZE_CTRL_ENABLED choice) is defined with a warning, which has no effect for choice symbols.
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/bt/host/nimble/Kconfig.in:1124: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/bt/controller/esp32c3/Kconfig.in:649: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/esp_hw_support/./lowpower/port/esp32p4/Kconfig.p4_rev3_mspi_workaround:6: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/esp_mm/Kconfig:20: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/esp_system/./port/soc/esp32s3/Kconfig.memory:21: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/openthread/Kconfig:106: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/bt/sdkconfig.rename.esp32s3:4: duplicate rename mapping for CONFIG_BT_NIMBLE_COEX_PHY_CODED_TX_RX_TLIM_EN: previous target CONFIG_BT_LE_COEX_PHY_CODED_TX_RX_TLIM_EN, new target CONFIG_BT_CTRL_COEX_PHY_CODED_TX_RX_TLIM_EN - last mapping is used
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/bt/sdkconfig.rename.esp32s3:5: duplicate rename mapping for CONFIG_BT_NIMBLE_COEX_PHY_CODED_TX_RX_TLIM_DIS: previous target CONFIG_BT_LE_COEX_PHY_CODED_TX_RX_TLIM_DIS, new target CONFIG_BT_CTRL_COEX_PHY_CODED_TX_RX_TLIM_DIS - last mapping is used
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:408: CONFIG_BOOTLOADER_COMPILER_OPTIMIZATION_NONE was replaced with CONFIG_BOOTLOADER_COMPILER_OPTIMIZATION_DEBUG
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:757: CONFIG_GPTIMER_ISR_IRAM_SAFE was replaced with CONFIG_GPTIMER_ISR_CACHE_SAFE
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:785: CONFIG_MCPWM_ISR_IRAM_SAFE was replaced with CONFIG_MCPWM_ISR_CACHE_SAFE
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:994: CONFIG_PERIPH_CTRL_FUNC_IN_IRAM was replaced with CONFIG_ESP_PERIPH_CTRL_FUNC_IN_IRAM
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:1151: CONFIG_ESP_SYSTEM_MEMPROT_FEATURE was replaced with CONFIG_ESP_SYSTEM_MEMPROT
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:1152: CONFIG_ESP_SYSTEM_MEMPROT_FEATURE_LOCK was replaced with CONFIG_ESP_SYSTEM_MEMPROT_PMS_LOCK
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:1203: CONFIG_ESP_SYSTEM_BROWNOUT_INTR was replaced with CONFIG_ESP_BROWNOUT_USE_INTR
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:1686: CONFIG_MBEDTLS_ATCA_HW_ECDSA_SIGN was replaced with CONFIG_MBEDTLS_SECURE_ELEMENT_DRIVER_ENABLED
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:1687: CONFIG_MBEDTLS_ATCA_HW_ECDSA_VERIFY was replaced with CONFIG_MBEDTLS_SECURE_ELEMENT_DRIVER_ENABLED
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:1794: CONFIG_NEWLIB_STDOUT_LINE_ENDING_CRLF was replaced with CONFIG_LIBC_STDOUT_LINE_ENDING_CRLF
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:1795: CONFIG_NEWLIB_STDOUT_LINE_ENDING_LF was replaced with CONFIG_LIBC_STDOUT_LINE_ENDING_LF
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:1796: CONFIG_NEWLIB_STDOUT_LINE_ENDING_CR was replaced with CONFIG_LIBC_STDOUT_LINE_ENDING_CR
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:1797: CONFIG_NEWLIB_STDIN_LINE_ENDING_CRLF was replaced with CONFIG_LIBC_STDIN_LINE_ENDING_CRLF
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:1798: CONFIG_NEWLIB_STDIN_LINE_ENDING_LF was replaced with CONFIG_LIBC_STDIN_LINE_ENDING_LF
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:1799: CONFIG_NEWLIB_STDIN_LINE_ENDING_CR was replaced with CONFIG_LIBC_STDIN_LINE_ENDING_CR
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:1800: CONFIG_NEWLIB_NANO_FORMAT was replaced with CONFIG_LIBC_NEWLIB_NANO_FORMAT
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:1801: CONFIG_NEWLIB_TIME_SYSCALL_USE_RTC_HRT was replaced with CONFIG_LIBC_TIME_SYSCALL_USE_RTC_HRT
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:1802: CONFIG_NEWLIB_TIME_SYSCALL_USE_RTC was replaced with CONFIG_LIBC_TIME_SYSCALL_USE_RTC
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:1803: CONFIG_NEWLIB_TIME_SYSCALL_USE_HRT was replaced with CONFIG_LIBC_TIME_SYSCALL_USE_HRT
+NOTE: /home/thegunn/github/AirJack/firmware/tx/sdkconfig:1804: CONFIG_NEWLIB_TIME_SYSCALL_USE_NONE was replaced with CONFIG_LIBC_TIME_SYSCALL_USE_NONE
+NOTE: Kconfig parser version: 1
+NOTE: Kconfig defaults policy: use sdkconfig
+NOTE: Status: Finished with notifications
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/mbedtls/Kconfig:1575: MBEDTLS_SECURE_ELEMENT_DRIVER_ENABLED assigned multiple times: n (user-set), n (user-set) -> using n
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/partition_table/Kconfig.projbuild:129: PARTITION_TABLE_CUSTOM_FILENAME has user-set value partitions.csv from /home/thegunn/github/AirJack/firmware/tx/sdkconfig but is not visible (disabled dependency)
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/esp_driver_spi/Kconfig:3: SPI_MASTER_IN_IRAM has user-set value n from /home/thegunn/github/AirJack/firmware/tx/sdkconfig but is not visible (disabled dependency)
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/esp_libc/Kconfig:107: LIBC_NEWLIB_NANO_FORMAT has user-set value n from /home/thegunn/github/AirJack/firmware/tx/sdkconfig but is not visible (disabled dependency)
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/esp_stdio/Kconfig:150: ESP_CONSOLE_UART_BAUDRATE has user-set value 115200 from /home/thegunn/github/AirJack/firmware/tx/sdkconfig but is not visible (disabled dependency)
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/app_trace/Kconfig.apptrace:109: APPTRACE_LOCK_ENABLE has user-set value y from /home/thegunn/github/AirJack/firmware/tx/sdkconfig but is not visible (disabled dependency)
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/freertos/Kconfig:7: FREERTOS_SMP has user-set value n from /home/thegunn/github/AirJack/firmware/tx/sdkconfig but is not visible (disabled dependency)
+NOTE: /home/thegunn/.espressif/v6.1.1/esp-idf/components/app_trace/Kconfig.apptrace:3: APPTRACE_DESTINATION has all choice symbols disabled in sdkconfig; the choice is not visible. Source: (unknown)
+NOTE: user value 68 on the int symbol LWIP_DHCP_OPTIONS_LEN (defined at /home/thegunn/.espressif/v6.1.1/esp-idf/components/lwip/Kconfig:381) ignored due to being outside the active range ([69, 255]) -- falling back on defaults
+CMake Warning at /home/thegunn/.espressif/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  '/home/thegunn/.espressif/v6.1.1/esp-idf/components/esp_wifi/wifi_apps/roaming_app/include'
+  belongs to component esp_wifi but is being used by component
+  wpa_supplicant.  It is recommended to define the component dependency for
+  wpa_supplicant on the component esp_wifi, i.e.  'idf_component_register(...
+  PRIV_REQUIRES esp_wifi)' in the CMakeLists.txt of wpa_supplicant, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component esp_wifi.
+Call Stack (most recent call first):
+  /home/thegunn/.espressif/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  /home/thegunn/.espressif/v6.1.1/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+
+CMake Warning at /home/thegunn/.espressif/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  '/home/thegunn/.espressif/v6.1.1/esp-idf/components/esp_wifi/wifi_apps/roaming_app/src'
+  belongs to component esp_wifi but is being used by component
+  wpa_supplicant.  It is recommended to define the component dependency for
+  wpa_supplicant on the component esp_wifi, i.e.  'idf_component_register(...
+  PRIV_REQUIRES esp_wifi)' in the CMakeLists.txt of wpa_supplicant, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component esp_wifi.
+Call Stack (most recent call first):
+  /home/thegunn/.espressif/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  /home/thegunn/.espressif/v6.1.1/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+
+CMake Warning at /home/thegunn/.espressif/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  '/home/thegunn/.espressif/v6.1.1/esp-idf/components/esp_wifi/wifi_apps/include/apps_private'
+  belongs to component esp_wifi but is being used by component
+  wpa_supplicant.  It is recommended to define the component dependency for
+  wpa_supplicant on the component esp_wifi, i.e.  'idf_component_register(...
+  PRIV_REQUIRES esp_wifi)' in the CMakeLists.txt of wpa_supplicant, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component esp_wifi.
+Call Stack (most recent call first):
+  /home/thegunn/.espressif/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  /home/thegunn/.espressif/v6.1.1/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+
+CMake Warning at /home/thegunn/.espressif/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  '/home/thegunn/.espressif/v6.1.1/esp-idf/components/wpa_supplicant/src'
+  belongs to component wpa_supplicant but is being used by component
+  esp_wifi.  It is recommended to define the component dependency for
+  esp_wifi on the component wpa_supplicant, i.e.  'idf_component_register(...
+  PRIV_REQUIRES wpa_supplicant)' in the CMakeLists.txt of esp_wifi, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component wpa_supplicant.
+Call Stack (most recent call first):
+  /home/thegunn/.espressif/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  /home/thegunn/.espressif/v6.1.1/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+
+CMake Warning at /home/thegunn/.espressif/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:106 (message):
+  Private include directory
+  '/home/thegunn/.espressif/v6.1.1/esp-idf/components/wpa_supplicant/esp_supplicant/src'
+  belongs to component wpa_supplicant but is being used by component
+  esp_wifi.  It is recommended to define the component dependency for
+  esp_wifi on the component wpa_supplicant, i.e.  'idf_component_register(...
+  PRIV_REQUIRES wpa_supplicant)' in the CMakeLists.txt of esp_wifi, and
+  specify the included directory as idf_component_register(...
+  PRIV_INCLUDE_DIRS <dir relative to component>) in the CMakeLists.txt of
+  component wpa_supplicant.
+Call Stack (most recent call first):
+  /home/thegunn/.espressif/v6.1.1/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  /home/thegunn/.espressif/v6.1.1/esp-idf/CMakeLists.txt:356 (__component_validation_run_checks)
+
+

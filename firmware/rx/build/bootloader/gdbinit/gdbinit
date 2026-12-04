@@ -1,0 +1,2 @@
+source /home/thegunn/github/AirJack/firmware/rx/build/bootloader/gdbinit/symbols
+source /home/thegunn/github/AirJack/firmware/rx/build/bootloader/gdbinit/connect

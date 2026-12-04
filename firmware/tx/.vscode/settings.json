@@ -1,0 +1,17 @@
+{
+  "idf.currentSetup": "/home/thegunn/.espressif/v6.1.1/esp-idf",
+  "clangd.path": "/home/thegunn/.espressif/tools/esp-clangd/esp-21.1.3_20260408/esp-clangd/bin/clangd",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=/home/thegunn/github/AirJack/firmware/tx/build"
+  ],
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.customExtraVars": {
+    "IDF_TOOLS_PATH": "/home/thegunn/.espressif/tools"
+  },
+  "idf.flashType": "UART",
+  "idf.port": "/dev/ttyACM0"
+}
